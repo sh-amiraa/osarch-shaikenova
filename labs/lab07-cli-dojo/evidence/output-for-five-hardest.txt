@@ -1,0 +1,80 @@
+=== 7: count .dll files in System32 ===
+3441
+=== 13: who listens on port 135 ===
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING       572
+  TCP    [::]:135               [::]:0                 LISTENING       572
+=== 14: PID 572 to program name ===
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+svchost.exe                    572 Services                   0     10,524 K
+=== 17: files in C:\Windows\Logs changed in the last 7 days ===
+
+12/6/2026 "C:\Windows\Logs\CBS"
+12/6/2026 "C:\Windows\Logs\IsolationSession.log"
+12/6/2026 "C:\Windows\Logs\MeasuredBoot"
+12/6/2026 "C:\Windows\Logs\SIH"
+12/6/2026 "C:\Windows\Logs\StorGroupPolicy.log"
+12/6/2026 "C:\Windows\Logs\waasmedic"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate"
+12/6/2026 "C:\Windows\Logs\CBS\CBS.log"
+12/6/2026 "C:\Windows\Logs\CBS\CbsPersist_20261206115246.log"
+12/6/2026 "C:\Windows\Logs\DISM\dism.log"
+12/6/2026 "C:\Windows\Logs\NetSetup\service.0.etl"
+12/6/2026 "C:\Windows\Logs\SIH\SIH.20261206.033750.761.1.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_113650_578.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_114541_530.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_114642_719.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_115221_305.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_115541_672.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_115840_073.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_120041_753.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_120427_707.etl"
+12/6/2026 "C:\Windows\Logs\waasmedic\waasmedic.20261206_120900_676.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.033702.846.1.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.1.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.2.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.3.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.4.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.5.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.6.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.7.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.8.etl"
+12/6/2026 "C:\Windows\Logs\WindowsUpdate\WindowsUpdate.20261206.034349.813.9.etl"
+12/6/2026 "C:\Windows\Logs\WinREAgent\diagerr.xml"
+12/6/2026 "C:\Windows\Logs\WinREAgent\diagwrn.xml"
+12/6/2026 "C:\Windows\Logs\WinREAgent\setupact.log"
+12/6/2026 "C:\Windows\Logs\WinREAgent\setuperr.log"
+=== 19: robocopy mirror without *.txt, log file ===
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows
+-------------------------------------------------------------------------------
+
+  Started : Sunday, December 6, 2026 4:02:33 AM
+   Source : C:\dojo\
+     Dest : C:\dojo-copy\
+
+    Files : *.*
+
+Exc Files : *.txt
+
+  Options : *.* /S /E /DCOPY:DA /COPY:DAT /PURGE /MIR /R:1000000 /W:30
+
+------------------------------------------------------------------------------
+
+          New Dir          1    C:\dojo\
+          New Dir          0    C:\dojo\a\
+          New Dir          0    C:\dojo\a\b\
+          New Dir          0    C:\dojo\a\b\c\
+          New Dir          0    C:\dojo\evidence\
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :         5         5         0         0         0         0
+   Files :         1         0         1         0         0         0
+   Bytes :        34         0        34         0         0         0
+   Times :   0:00:00   0:00:00                       0:00:00   0:00:00
+   Ended : Sunday, December 6, 2026 4:02:33 AM
+

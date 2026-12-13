@@ -43,6 +43,6 @@ At level 2 → 3 I first typed `cat "spaces in this filename"` and got `No such 
 (A similar mistake at level 3 → 4: I guessed `cat inhere/.hidden`, but the hidden file was really called `...Hiding-From-You` — I should read `ls -la` before guessing.)
 
 ## Evidence
-- evidence/script-run-level-5.txt — the script connecting as bandit5
-- evidence/script-run-no-argument.txt — the refusal and its exit code
-- evidence/shellcheck-clean.txt — ShellCheck with no findings
+- [evidence/script-run-level-5.txt](evidence/script-run-level-5.txt) — the script connecting as bandit5
+- [evidence/script-run-no-argument.txt](evidence/script-run-no-argument.txt) — the refusal and its exit code
+- [evidence/shellcheck-clean.txt](evidence/shellcheck-clean.txt) — ShellCheck with no findings

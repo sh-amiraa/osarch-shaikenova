@@ -1,0 +1,3 @@
+# What happened — for Madina
+
+On the first new computer, somebody had typed in a wrong network setting, so it was cut off from the office router and could not reach anything outside; on the second one, a hidden setting in its built-in protection was stopping it from sending anything out at all. I put the first computer back to setting itself up automatically, as it did before, and removed the hidden blocking setting from the second one while keeping its protection switched on, and I checked that both stay fixed after a restart. The internet and the shared folders now open normally on both computers — if it happens again, tell IT which computer it is and at what time it stopped working.

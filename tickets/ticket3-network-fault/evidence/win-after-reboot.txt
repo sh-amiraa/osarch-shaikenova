@@ -1,0 +1,71 @@
+System Boot Time:              12/18/2026, 5:55:02 AM
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-F2Q5IDF
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . : Home
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-0E-59-44
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::f130:154c:80a2:ea86%9(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.3(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Friday, December 18, 2026 5:55:07 AM
+   Lease Expires . . . . . . . . . . : Friday, December 18, 2026 6:05:06 AM
+   Default Gateway . . . . . . . . . : 10.0.2.1
+   DHCP Server . . . . . . . . . . . : 10.0.2.2
+   DHCPv6 IAID . . . . . . . . . . . : 84410407
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-70-61-DC-08-00-27-0E-59-44
+   DNS Servers . . . . . . . . . . . : 192.168.1.1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+   Connection-specific DNS Suffix Search List :
+                                       Home
+
+Pinging 10.0.2.1 with 32 bytes of data:
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+Reply from 10.0.2.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 10.0.2.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=75ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 75ms, Maximum = 75ms, Average = 75ms
+Non-authoritative answer:
+Server:  813Gv2-2.Home
+Address:  192.168.1.1
+
+Name:    google.com
+Addresses:  2a00:1450:4001:c0f::66
+	  2a00:1450:4001:c0f::8a
+	  2a00:1450:4001:c0f::71
+	  2a00:1450:4001:c0f::8b
+	  142.251.20.138
+	  142.251.20.101
+	  142.251.20.139
+	  142.251.20.100
+	  142.251.20.102
+	  142.251.20.113
+
+
+No rules match the specified criteria.
+

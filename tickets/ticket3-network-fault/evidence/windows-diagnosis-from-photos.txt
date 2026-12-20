@@ -1,0 +1,221 @@
+TRANSCRIBED FROM PHOTOS - NOT CAPTURED BY REDIRECTION
+Source: evidence/diagnosis-photos.pdf, pages 5-11 (photos of the lab02-windows Command Prompt, 2026-12-18).
+These outputs were only photographed at the time. This file is a word-for-word retyping of what is
+readable in the photos, so the search can be read and searched as text. The PDF is the original.
+Where two photos overlap, the overlapping lines are written once.
+
+===== PDF pages 5-6 =====
+Microsoft Windows [Version 10.0.26300.9711]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Dima>netsh interface show interface
+
+Admin State    State          Type             Interface Name
+-------------------------------------------------------------------------
+Enabled        Connected      Dedicated        Ethernet
+
+
+C:\Users\Dima>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : DESKTOP-F2Q5IDF
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Intel(R) PRO/1000 MT Desktop Adapter
+   Physical Address. . . . . . . . . : 08-00-27-0E-59-44
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::f130:154c:80a2:ea86%9(Preferred)
+   Autoconfiguration IPv4 Address. . : 169.254.31.193(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . :
+   DHCPv6 IAID . . . . . . . . . . . : 84410407
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-70-61-DC-08-00-27-0E-59-44
+   DNS Servers . . . . . . . . . . . : fec0:0:0:ffff::1%1
+                                       fec0:0:0:ffff::2%1
+                                       fec0:0:0:ffff::3%1
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+C:\Users\Dima>route print
+===========================================================================
+Interface List
+  9...08 00 27 0e 59 44 ......Intel(R) PRO/1000 MT Desktop Adapter
+  1...........................Software Loopback Interface 1
+===========================================================================
+
+IPv4 Route Table
+===========================================================================
+Active Routes:
+Network Destination        Netmask          Gateway       Interface  Metric
+        127.0.0.0        255.0.0.0         On-link         127.0.0.1    331
+        127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
+  127.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+      169.254.0.0      255.255.0.0         On-link    169.254.31.193    281
+   169.254.31.193  255.255.255.255         On-link    169.254.31.193    281
+  169.254.255.255  255.255.255.255         On-link    169.254.31.193    281
+        224.0.0.0        240.0.0.0         On-link         127.0.0.1    331
+        224.0.0.0        240.0.0.0         On-link    169.254.31.193    281
+  255.255.255.255  255.255.255.255         On-link         127.0.0.1    331
+  255.255.255.255  255.255.255.255         On-link    169.254.31.193    281
+===========================================================================
+Persistent Routes:
+  None
+
+===== PDF page 7 =====
+IPv6 Route Table
+===========================================================================
+Active Routes:
+ If Metric Network Destination      Gateway
+  1    331 ::1/128                  On-link
+  9    281 fe80::/64                On-link
+  9    281 fe80::f130:154c:80a2:ea86/128
+                                    On-link
+  1    331 ff00::/8                 On-link
+  9    281 ff00::/8                 On-link
+===========================================================================
+Persistent Routes:
+  None
+
+C:\Users\Dima>ip neigh
+'ip' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Dima>ip route
+'ip' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Dima>arp -a
+
+Interface: 169.254.31.193 --- 0x9
+  Internet Address      Physical Address      Type
+  10.0.2.1              52-54-00-12-35-00     dynamic
+  224.0.0.22            01-00-5e-00-00-16     static
+  224.0.0.252           01-00-5e-00-00-fc     static
+  239.255.255.250       01-00-5e-7f-ff-fa     static
+  255.255.255.255       ff-ff-ff-ff-ff-ff     static
+
+C:\Users\Dima>tracert 8.8.8.8
+
+===== PDF page 8 =====
+Tracing route to 8.8.8.8 over a maximum of 30 hops
+
+  1     Transmit error: code 1231.
+
+Trace complete.
+
+C:\Users\Dima>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+PING: transmit failed. General failure.
+PING: transmit failed. General failure.
+PING: transmit failed. General failure.
+PING: transmit failed. General failure.
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Dima>nslookup google.com
+Server:  UnKnown
+Address:  fec0:0:0:ffff::1
+
+*** UnKnown can't find google.com: No response from server
+
+C:\Users\Dima>type C:\Windows\System32\drivers\etc\hosts
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+
+===== PDF page 9 =====
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com          # source server
+#       38.25.63.10     x.acme.com              # x client host
+
+# localhost name resolution is handled within DNS itself.
+#       127.0.0.1       localhost
+#       ::1             localhost
+
+C:\Users\Dima>net use
+New connections will be remembered.
+
+There are no entries in the list.
+
+
+C:\Users\Dima>net view \\8.8.8.8
+System error 53 has occurred.
+
+The network path was not found.
+
+
+C:\Users\Dima>netsh advfirewall show allprofiles
+
+Domain Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+
+===== PDF pages 10-11 =====
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Private Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+Public Profile Settings:
+----------------------------------------------------------------------
+State                                 ON
+Firewall Policy                       BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (GPO-store only)
+LocalConSecRules                      N/A (GPO-store only)
+InboundUserNotification               Enable
+RemoteManagement                      Disable
+UnicastResponseToMulticast            Enable
+
+Logging:
+LogAllowedConnections                 Disable
+LogDroppedConnections                 Disable
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+Ok.
+
+
+C:\Users\Dima>

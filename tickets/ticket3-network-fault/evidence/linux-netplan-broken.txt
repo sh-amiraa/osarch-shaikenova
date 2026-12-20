@@ -1,0 +1,11 @@
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: false
+      addresses: [10.0.9.5/24]
+      routes:
+        - to: default
+          via: 10.0.2.1
+      nameservers:
+        addresses: [10.0.2.1]

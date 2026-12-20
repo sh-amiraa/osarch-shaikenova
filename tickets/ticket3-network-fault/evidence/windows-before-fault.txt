@@ -1,0 +1,24 @@
+PS C:\Users\Dima> ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=82ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=82ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=82ms TTL=128
+Reply from 8.8.8.8: bytes=32 time=81ms TTL=128
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 81ms, Maximum = 82ms, Average = 81ms
+PS C:\Users\Dima> ping google.com
+
+Pinging google.com [142.251.110.138] with 32 bytes of data:
+Reply from 142.251.110.138: bytes=32 time=79ms TTL=128
+Reply from 142.251.110.138: bytes=32 time=78ms TTL=128
+Reply from 142.251.110.138: bytes=32 time=79ms TTL=128
+Reply from 142.251.110.138: bytes=32 time=79ms TTL=128
+
+Ping statistics for 142.251.110.138:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 78ms, Maximum = 79ms, Average = 78ms

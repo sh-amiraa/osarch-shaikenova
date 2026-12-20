@@ -1,0 +1,17 @@
+dima@dimax:~$ ping 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=117 time=81.4 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=82.3 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=82.0 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=82.5 ms
+^C
+--- 8.8.8.8 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3793ms
+rtt min/avg/max/mdev = 81.406/82.060/82.523/0.424 ms
+dima@dimax:~$ ping google.com
+PING google.com (142.251.110.113) 56(84) bytes of data.
+64 bytes from bz-in-f113.1e100.net (142.251.110.113): icmp_seq=1 ttl=113 time=75.6 ms
+^C
+--- google.com ping statistics ---
+1 packets transmitted, 1 received, 0% packet loss, time 0ms
+rtt min/avg/max/mdev = 75.576/75.576/75.576/0.000 ms

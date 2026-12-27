@@ -2,7 +2,7 @@
 
 **Pair:** Dinmukhamed + Amira    
 **Machine:** Windows (PowerShell 7 / CMD)  
-**Date:** 27.12.2026  
+**Date:** 27.12.2026   
 
 ## What I did
 
@@ -11,10 +11,6 @@ I completed all 15 questions in PowerShell 7 using only local help tools (`Get-C
 ### Q1 — Stop a service
 **Answer:** The cmdlet is `Stop-Service`. The parameter that forces it to stop even when other services depend on it is `-Force`.  
 **Path:** `Get-Command -Verb Stop` → `Get-Help Stop-Service -Examples` → `Get-Help Stop-Service -Parameter Force`
-
-```powershell
-Get-Help Stop-Service -Parameter Force
-```
 
 ### Q2 — List folder contents recursively
 **Answer:** The cmdlet is `Get-ChildItem`. The parameter that makes it go into every subfolder is `-Recurse`.  
@@ -42,8 +38,8 @@ Get-Help Stop-Service -Parameter Force
 **Path:** `Get-Command -Noun Item`
 
 ### Q8 — Approved verb for creating a new user
-**Answer:** Use `New` (not `Create`). `Get-Verb` shows the approved verbs list.  
-**Path:** `Get-Command -Verb New` → `Get-Command Get-Verb` → `Get-Help Get-Verb -Examples`
+**Answer:** Use `New` (not `Create`). Filtering `Get-Verb` for `New,Create` returned only `New` (`Create` is not an approved verb). `Get-Verb` shows the approved verbs list.  
+**Path:** `Get-Command -Verb New` → `Get-Command Get-Verb` → `Get-Help Get-Verb -Examples` → `Get-Verb | Where-Object Verb -in New,Create`
 
 ### Q9 — Process memory properties
 **Answer:** Memory properties include `WorkingSet` / `WorkingSet64` (`WS`), `PagedMemorySize` / `PagedMemorySize64` (`PM`), `NonpagedSystemMemorySize` / `NonpagedSystemMemorySize64` (`NPM`), `VirtualMemorySize` / `VirtualMemorySize64` (`VM`), and `PrivateMemorySize` / `PrivateMemorySize64`.  
@@ -51,7 +47,8 @@ Get-Help Stop-Service -Parameter Force
 
 ### Q10 — Full type name of `Get-Service` objects
 **Answer:** `System.Service.ServiceController#StartupType` (as printed by `Get-Member` in this PowerShell 7 session).  
-**Path:** `Get-Service | Get-Member`
+**Path:** `Get-Service | Get-Member`  
+**Note:** I did not inspect `Get-Help Get-Service -Full` (`OUTPUTS`) in this transcript, so the report keeps the exact type string observed from `Get-Member`.
 
 ### Q11 — Comparison operators `about_` topic
 **Answer:** The topic is `about_Comparison_Operators`. The case-sensitive equality operator is `-ceq`.  
@@ -101,8 +98,8 @@ In Q12, `Get-Help Test-NetConnection -Examples` had no installed help page, so I
 
 ## Which shell's help was harder to use
 
-CMD's help was noticeably harder to use than PowerShell's. In PowerShell, I could discover commands systematically with `Get-Command -Verb`, `Get-Command -Noun`, or wildcards, then read consistent `-Examples` and `-Parameter` sections. In CMD, help behavior was inconsistent across tools: `dir /?` worked cleanly, `sc /?` printed `ERROR: Unrecognized command` before usage, and `sc stop /?` failed with `OpenService FAILED 123`. PowerShell also let me inspect output types and memory properties with `Get-Member`, whereas CMD only returned plain text. Finally, PowerShell's local examples gave concrete usage patterns, while CMD's help mostly listed terse flags without examples.
+CMD's help was noticeably harder to use than PowerShell's. In PowerShell, I could discover commands systematically with `Get-Command -Verb`, `Get-Command -Noun`, or wildcards, then read consistent `-Examples` and `-Parameter` sections. In CMD, help behavior was inconsistent across tools: `dir /?` worked cleanly, `sc /?` printed `ERROR: Unrecognized command` before usage, and `sc stop /?` failed with `OpenService FAILED 123`. PowerShell also let me inspect output types and memory properties with `Get-Member`, whereas CMD only returned plain text. Finally, examples were uneven in CMD: `sc /?` included `EXAMPLE` and `SYNTAX EXAMPLES` sections, while `dir /?`, `help dir`, and `net help stop` had no usage examples.
 
 ## Evidence
 
-- `evidence/cmd-equivalents.txt` — full CMD help outputs for Q1 (`sc /?`, `sc stop /?`, `net help stop`), Q2 (`help dir`, `dir /?`), and Q3 (`dir /?`).
+- `evidence/cmd-equivalents.txt` — full CMD help outputs for Q1 (`sc /?`, `sc stop /?`, `net help stop`), Q2 (`help dir`), and Q3 (`dir /?`).

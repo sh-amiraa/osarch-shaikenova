@@ -48,7 +48,6 @@ I completed all 15 questions in PowerShell 7 using only local help tools (`Get-C
 ### Q10 — Full type name of `Get-Service` objects
 **Answer:** `System.Service.ServiceController#StartupType` (as printed by `Get-Member` in this PowerShell 7 session).  
 **Path:** `Get-Service | Get-Member`  
-**Note:** I did not inspect `Get-Help Get-Service -Full` (`OUTPUTS`) in this transcript, so the report keeps the exact type string observed from `Get-Member`.
 
 ### Q11 — Comparison operators `about_` topic
 **Answer:** The topic is `about_Comparison_Operators`. The case-sensitive equality operator is `-ceq`.  

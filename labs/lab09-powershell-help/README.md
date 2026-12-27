@@ -1,9 +1,8 @@
 # Lab 9 — The help-system scavenger hunt
 
-**Pair:** [Your name & partner's name]  
-**Driver first half:** [Name]  
+**Pair:** Dinmukhamed + Amira    
 **Machine:** Windows (PowerShell 7 / CMD)  
-**Date:** 2026-12-27  
+**Date:** 27.12.2026  
 
 ## What I did
 
